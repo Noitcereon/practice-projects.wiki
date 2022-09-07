@@ -1,0 +1,7 @@
+# Projects of Note
+
+There are some projects in here, which are larger than others. These I'd like to point out here.
+
+## Project 1
+
+## Project 2
